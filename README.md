@@ -1,6 +1,6 @@
 # Hi, I'm Pratik Saptarshi 👋
 
-Senior Engineering leader and solutions specialist. I build in the open and rapidly prototype using agentic workflows — currently shipping ideas and solutions in native tooling across Go, Rust, TypeScript, and Python.
+Organizational transformational leader, Engineering and solutions specialist. I build in the open and rapidly prototype using agentic workflows — currently shipping ideas and solutions in native tooling across Go, Rust, TypeScript, and Python.
 
 ## What I'm working on
 
